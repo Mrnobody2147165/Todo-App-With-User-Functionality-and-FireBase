@@ -1,0 +1,36 @@
+.list-content{
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    list-style: none;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #fff;
+    padding: 10px;
+    transition:0.3s all ease-in-out;
+}
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.buttons button {
+    padding: 6px 30px;
+}
+.buttons button:hover {
+    cursor: pointer;
+}
+.buttons select {
+    padding: 6px 30px;
+}
+.buttons select:hover {
+    cursor:pointer
+}
+p {
+    font-size: 12px;
+    font-weight: 600;
+}
+h2 {
+    margin: 0;
+}
+

@@ -1,0 +1,73 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.wrapper {
+  max-height: 600px;
+  height: 100%;
+  max-width: 650px;
+  width: 100%;
+  border: 3px solid #fff;
+  padding: 20px;
+  border-radius: 6px;
+  transition: 0.3s all ease-in-out;
+}
+.wrapper h1 {
+  text-align: center;
+}
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.overflow-wrapper {
+  overflow-y: auto;
+  overflow: auto;
+  max-height: 409px;
+  height: 100%;
+  margin-top: 20px;
+}
+.themechanger {
+  font-size: 26px;
+  background-color: transparent;
+  border: none;
+}
+.themechanger:hover {
+  cursor: pointer;
+}
+.top-btns {
+  display: flex;
+  justify-content: space-between;
+}
+.about {
+  padding: 10px;
+  font-size: 16px;
+}
+.about:hover {
+  cursor: pointer;
+}
+.logout {
+  padding: 10px;
+  font-size: 16px;
+}
+.logout:hover {
+  cursor: pointer;
+}
+.nav-btns {
+  display: flex;
+  gap: 10px;
+}
+.nav-btns-left {
+  display:flex;
+  gap:10px;
+}
+.nav-btns-left p {
+  font-size: 14px;
+}
+
